@@ -53,23 +53,14 @@ $categorias = [
 // de um produto mais barato. Enquanto o id estiver vazio, a inscrição da modalidade
 // vai para a secretaria pelo WhatsApp.
 $modalidades = [
-    'workshop' => [
-        'titulo'      => 'Workshop Presencial',
-        // segunda linha do título, só no card
-        'subtitulo'   => 'Teórico + Prático',
-        'nota'        => '20 e 21 de novembro, em São Paulo: sexta-feira de teoria aplicada e sábado de prática presencial. 16 horas, 30 vagas presenciais e gravação da teoria por 12 meses.',
-        'botao'       => 'Quero participar presencialmente do workshop',
-        'checkout_id' => ['geral' => '68633'],
-        'precos'      => [
-            'geral' => ['1' => 125000, '2' => 125000],
-        ],
-    ],
+    // O evento já aconteceu (20 e 21 de novembro): o card presencial (produto 68633,
+    // R$ 1.250,00) saiu da página e fica só a gravação da teoria.
     // Reaproveita o produto 68634, que no carrinho era o do simpósio isolado.
     'teorico' => [
-        'titulo'      => 'Workshop Transmitido + Gravado',
+        'titulo'      => 'Workshop Gravado',
         'subtitulo'   => 'Apenas Teórico',
-        'nota'        => 'Inscrição avulsa somente na teoria aplicada de sexta-feira, 20 de novembro. Assista ao vivo, online ou presencialmente, e acesse a gravação por 12 meses.',
-        'botao'       => 'Quero a teoria online ou presencial',
+        'nota'        => 'Acesso à gravação da teoria aplicada de sexta-feira, 20 de novembro, por 12 meses.',
+        'botao'       => 'Quero acessar a gravação',
         'checkout_id' => ['geral' => '68634'],
         'precos'      => [
             'geral' => ['1' => 45000, '2' => 45000],

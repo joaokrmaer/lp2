@@ -144,9 +144,8 @@ $programacao = [
 ];
 
 $inclusos = [
-    'Workshop presencial: certificado UFAPE conforme presença',
-    'Somente a teoria: certificado das 8 horas teóricas como ouvinte',
-    'Gravação da teoria por 12 meses nas duas modalidades, liberada 7 dias úteis após o evento',
+    'Certificado das 8 horas teóricas como ouvinte',
+    'Gravação da teoria disponível por 12 meses',
 ];
 
 // A foto entra quando a coordenação enviar; sem ela o card mostra só nome e atuação.
@@ -187,6 +186,6 @@ $faq = [
     ['Preciso saber interpretar EEG?', 'Não é necessário conhecimento prévio de interpretação de EEG. A teoria aplicada apresenta a base para os exercícios do workshop.'],
     ['Por quanto tempo terei acesso à gravação?', 'Por 12 meses. A gravação da teoria é liberada sete dias úteis após o evento, tanto para quem comprou somente a teoria quanto para quem participa do workshop presencial completo.'],
     ['Haverá certificado?', 'Sim. No workshop presencial, o certificado é emitido conforme presença. Quem adquirir somente a teoria recebe certificado das 8 horas teóricas como ouvinte.'],
-    ['Alunos UFAPE têm desconto?', 'Sim. Alunos e ex-alunos UFAPE têm 20% de desconto nas duas modalidades, mediante comprovação do vínculo.'],
+    ['Alunos UFAPE têm desconto?', 'Sim. Alunos e ex-alunos UFAPE têm 20% de desconto, mediante comprovação do vínculo.'],
     ['Quantas vagas existem?', 'São 30 vagas presenciais, preenchidas por ordem de inscrição.'],
 ];

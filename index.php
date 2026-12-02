@@ -164,7 +164,7 @@ require __DIR__ . ($no_sistema ? '/includes/header-sistema.php' : '/includes/hea
         </div>
 
         <p class="aviso-lote">
-            Aluno e ex-aluno UFAPE têm 20% de desconto nas duas modalidades, mediante comprovação do vínculo com a
+            Aluno e ex-aluno UFAPE têm 20% de desconto, mediante comprovação do vínculo com a
             secretaria.
         </p>
     </div>

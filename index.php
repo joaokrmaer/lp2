@@ -93,6 +93,27 @@ require __DIR__ . ($no_sistema ? '/includes/header-sistema.php' : '/includes/hea
     </div>
 </section>
 
+<section class="secao secao-video" id="como-foi">
+    <div class="lp-container">
+        <div class="bloco-video">
+            <div class="texto-video">
+                <span class="chapeu">Veja como foi</span>
+                <h2>Como foi o nosso workshop</h2>
+                <p>
+                    Os melhores momentos do treinamento realizado nos dias 20 e 21 de novembro, na UFAPE.
+                </p>
+                <a class="bt bt-claro" href="#investimento">Quero acessar a gravação</a>
+            </div>
+            <div class="moldura-video">
+                <video controls playsinline preload="metadata"
+                       src="<?= $lp ?>/assets/video/como-foi-o-workshop.mp4#t=0.1">
+                    Seu navegador não reproduz vídeo.
+                </video>
+            </div>
+        </div>
+    </div>
+</section>
+
 <section class="secao cinza" id="programacao">
     <div class="lp-container">
         <h2 class="titulo-secao">Programação <span>do workshop</span></h2>
